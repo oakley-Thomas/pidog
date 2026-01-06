@@ -1,0 +1,1 @@
+#TODO: a simple chat functionallity with OpenAI. PiDog should listen for 
